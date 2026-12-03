@@ -1,0 +1,13 @@
+{
+  "name": "open-backlink-audit",
+  "version": "1.0.0",
+  "description": "Open Backlink Audit: a free domain authority, referring domain gap and anchor text audit against your competitors, with a live authority badge. Runs on the SpecStream Link Graph, no key needed.",
+  "author": {
+    "name": "SpecStream",
+    "url": "https://specstream.ai"
+  },
+  "homepage": "https://specstream.ai/backlinks-api",
+  "repository": "https://github.com/Specstreamai/open-backlink-audit",
+  "license": "MIT",
+  "keywords": ["seo", "backlinks", "domain-authority", "link-building", "geo", "aeo"]
+}
